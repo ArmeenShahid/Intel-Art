@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Intel Art</title><link rel="stylesheet" href="/static/style.css"></head><body>
+<header><b>IA &nbsp; Intel Art</b><a href="#create">Start a Project</a></header><main>
+<section class="hero"><div><small>CREATIVE INTELLIGENCE PLATFORM</small><h1>Create art<br><i>with purpose.</i></h1><p>Turn purpose, audience, emotion and context into a meaningful creative direction.</p><a class="btn" href="#create">Create My Creative Brief →</a></div><div class="visual">Purpose → Psychology → Culture → Story → Art</div></section>
+<section id="create" class="card"><small>01 / NEW PROJECT</small><h2>Tell us what you want to create.</h2><form id="f">
+<div class="grid">
+<label>Project name<input name="name" required placeholder="The Journey Within"></label>
+<label>Artwork type<select name="artwork_type"><option>Painting</option><option>Pencil sketch</option><option>Digital artwork</option><option>Illustration</option><option>Mural</option><option>Sculpture</option></select></label>
+<label>Purpose<select name="purpose"><option>Inspire</option><option>Motivate</option><option>Educate</option><option>Tell a story</option><option>Create awareness</option><option>Express an emotion</option><option>Preserve culture</option><option>Encourage reflection</option></select></label>
+<label>Audience<input name="audience" required placeholder="Museum visitors"></label>
+<label>Location<select name="location"><option>Museum</option><option>Gallery</option><option>Hotel</option><option>Hospital</option><option>School</option><option>Office</option><option>Public space</option><option>Social media</option></select></label>
+<label>Medium<select name="medium"><option>Graphite</option><option>Colored pencil</option><option>Charcoal</option><option>Watercolor</option><option>Acrylic</option><option>Oil</option><option>Digital</option></select></label>
+<label>Cultural context<input name="cultural_context" placeholder="Qatari heritage, Islamic geometry..."></label>
+<label>Emotions<div class="checks"><label><input type="checkbox" name="emotions" value="Hope">Hope</label><label><input type="checkbox" name="emotions" value="Growth">Growth</label><label><input type="checkbox" name="emotions" value="Peace">Peace</label><label><input type="checkbox" name="emotions" value="Motivation">Motivation</label><label><input type="checkbox" name="emotions" value="Reflection">Reflection</label><label><input type="checkbox" name="emotions" value="Healing">Healing</label><label><input type="checkbox" name="emotions" value="Courage">Courage</label></div></label></div>
+<label>Initial idea<textarea name="idea" placeholder="Describe your idea, even if incomplete..."></textarea></label><button class="btn">Analyze My Idea →</button></form><p id="loading" hidden>Intel Art is analyzing your project...</p></section>
+<section id="report" class="card" hidden><small>02 / CREATIVE INTELLIGENCE</small><h2>Your creative direction</h2><div id="out"></div></section>
+<section class="card"><small>03 / MY PROJECTS</small><h2>Saved projects</h2><div id="projects"></div></section></main><footer>Intel Art · V1 MVP</footer><script src="/static/app.js"></script></body></html>

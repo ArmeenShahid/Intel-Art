@@ -1,0 +1,64 @@
+[
+  {
+    "domain": "art",
+    "title": "Visual hierarchy",
+    "text": "Scale, contrast, position, isolation and detail can establish a focal point and guide visual attention.",
+    "tags": [
+      "composition",
+      "focal",
+      "attention"
+    ]
+  },
+  {
+    "domain": "psychology",
+    "title": "Color and context",
+    "text": "Color associations vary with context, culture and personal experience. Treat color as an intentional design variable, not a guaranteed emotional trigger.",
+    "tags": [
+      "color",
+      "emotion",
+      "culture"
+    ]
+  },
+  {
+    "domain": "psychology",
+    "title": "Environmental psychology",
+    "text": "Visual environments can influence perceived comfort and attention. Consider the purpose of the space, users, lighting and cultural context.",
+    "tags": [
+      "space",
+      "wellbeing",
+      "public"
+    ]
+  },
+  {
+    "domain": "storytelling",
+    "title": "Visual storytelling",
+    "text": "Visual narratives can use sequence, contrast, symbols, setting and transformation to communicate meaning.",
+    "tags": [
+      "story",
+      "narrative",
+      "symbolism"
+    ]
+  },
+  {
+    "domain": "culture",
+    "title": "Cultural sensitivity",
+    "text": "Cultural and religious symbols should be researched and used respectfully rather than as generic decoration.",
+    "tags": [
+      "Qatar",
+      "Arab",
+      "Islamic",
+      "heritage"
+    ]
+  },
+  {
+    "domain": "public-art",
+    "title": "Meaningful public art",
+    "text": "Public artwork is strongest when its visual form connects to the location, community, audience and intended experience.",
+    "tags": [
+      "museum",
+      "tourism",
+      "architecture",
+      "public"
+    ]
+  }
+]
