@@ -42,9 +42,8 @@ def home(): return FileResponse(BASE/"static/index.html")
 def generate(d:Project):
  src=retrieve(" ".join([d.purpose,d.audience,d.location," ".join(d.emotions),d.medium,d.cultural_context,d.idea]))
  report=demo(d.model_dump(),src)
- key=os.getenv("GEMINI_API_KEY","").strip()
- if key:
-  try:
+ key=os.getenv("GEM_API","").strip() if key:
+try:
    from google import genai
    client=genai.Client(api_key=key)
    ctx="\n".join(x["title"]+": "+x["text"] for x in src)
